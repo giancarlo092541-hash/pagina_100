@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElectroTech – Dispositivos Electrónicos</title>
+
+  <!-- ✅ Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- ✅ Íconos Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- ✅ Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ✅ CSS personalizado -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🔹 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark tech-navbar py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3 text-neon" href="#">⚡ ElectroTech</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-uppercase">
+          <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Ofertas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🔹 Carrusel -->
+  <div id="carouselExample" class="carousel slide container mt-5" data-bs-ride="carousel">
+    <div class="carousel-inner rounded-4 shadow-lg border border-danger border-2">
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Smartphone moderno">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Smartphones Modernos</h5>
+          <p>Diseños futuristas y tecnología de alto rendimiento.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Laptop moderna">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Laptops de Última Generación</h5>
+          <p>Potencia sin límites con diseño ultra delgado.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Tablet moderna">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Tablets Premium</h5>
+          <p>Versatilidad para trabajo, estudio y entretenimiento.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Smartwatch moderno">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Smartwatches Inteligentes</h5>
+          <p>Control total desde tu muñeca con estilo y precisión.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <!-- 🔹 Sección bienvenida -->
+  <section class="container text-center my-5">
+    <h2 class="fw-bold text-neon">Bienvenido a ElectroTech</h2>
+    <p class="lead text-muted">Explora la tecnología del futuro hoy: potencia, diseño y conectividad en un solo lugar.</p>
+    <a href="#" class="btn btn-outline-danger btn-lg fw-bold mt-3">Ver Productos</a>
+  </section>
+
+  <!-- 🔹 Footer ampliado -->
+  <footer class="tech-footer mt-5 py-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <!-- Columna 1 -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-neon mb-3">ElectroTech</h5>
+          <p class="text-secondary">Tu destino para dispositivos electrónicos de última generación. Tecnología con energía ⚡</p>
+        </div>
+        <!-- Columna 2 -->
+        <div class="col-md-4 mb-4">
+          <h6 class="text-light mb-3">Enlaces Rápidos</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Inicio</a></li>
+            <li><a href="#" class="footer-link">Productos</a></li>
+            <li><a href="#" class="footer-link">Ofertas</a></li>
+            <li><a href="#" class="footer-link">Contacto</a></li>
+          </ul>
+        </div>
+        <!-- Columna 3 -->
+        <div class="col-md-4 mb-4">
+          <h6 class="text-light mb-3">Contáctanos</h6>
+          <p><i class="bi bi-geo-alt-fill text-danger"></i> Calle Tecnología 101, Ciudad Digital</p>
+          <p><i class="bi bi-envelope-fill text-danger"></i> soporte@electrotech.com</p>
+          <p><i class="bi bi-telephone-fill text-danger"></i> +34 600 123 456</p>
+          <div class="mt-3">
+            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-danger opacity-50" />
+      <div class="text-center text-secondary mt-3">
+        © 2025 <span class="text-neon">ElectroTech</span>. Innovación sin límites.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
